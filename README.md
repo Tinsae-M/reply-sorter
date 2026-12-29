@@ -2,7 +2,7 @@
 
 A [Claude Code](https://claude.com/claude-code) skill that sorts replies from LinkedIn or email outreach and drafts the next message for the ones worth answering.
 
-![reply-sorter labels every reply, quotes the words behind it and drafts the next step](assets/preview.png)
+![reply-sorter labels every reply, quotes the words behind it and drafts the next step](assets/banner.png)
 
 Give it a batch of replies and it will:
 
