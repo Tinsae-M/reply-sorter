@@ -29,12 +29,19 @@ The [`examples`](examples) folder runs reply-sorter on 12 made up replies:
 ## Requirements
 
 - [Claude Code](https://claude.com/claude-code)
+- A Claude account with access to Claude Code, which may need a paid plan. The skill itself is free under the MIT licence.
 - Your replies, pasted in or saved as a CSV with the columns `id, name, company, channel, reply`
 
 ## Install
 
 ```bash
 git clone https://github.com/Tinsae-M/reply-sorter.git ~/.claude/skills/reply-sorter
+```
+
+Already installed? Get the latest version with:
+
+```bash
+cd ~/.claude/skills/reply-sorter && git pull
 ```
 
 Restart Claude Code and `/reply-sorter` is available as a slash command.

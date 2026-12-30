@@ -18,7 +18,7 @@ Sample output for a made up campaign. No real people or companies.
 
 **Answer today:** #1 Sara K., #11 Nadia F., #2 Omar H., #9 Hana S.
 
-**Do not contact:** #6 Marco B. (all channels), #10 Victor L. (LinkedIn only)
+**Do not contact:** #6 Marco B. (all channels), #10 Victor L. (this email address)
 
 ## Every reply
 
@@ -35,9 +35,9 @@ Sample output for a made up campaign. No real people or companies.
 | 7 | Aisha N. | Out of office | "out of the office until January 6" | Follow up once after January 6 | January 7, 2027 |
 | 5 | Grace T. | Not a fit | "We sell to hospitals, not software founders" | Thank her; close it | |
 | 6 | Marco B. | Stop | "Please remove me from your list." | Remove from all lists. No reply | |
-| 10 | Victor L. | Stop (LinkedIn) | "don't message me on here again" | Don't message on LinkedIn. He invited work email, but it isn't in the reply: only email if you already have it | |
+| 10 | Victor L. | Stop (Email) | "don't message me on here again" | The reply came by email, so stop using this address. He invited his work email, but it isn't in the reply: only use it if you already have it. If unsure which address he means, a human checks first | |
 
-Follow up dates for "March" and "after Q1" are the earliest dates that match their words. Check them before setting reminders.
+The follow up dates are suggestions, not their words. Lena said "in March" and Ben said "after Q1"; the dates are the earliest that fit. Check them before setting reminders.
 
 ## Draft replies
 
